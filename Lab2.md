@@ -109,10 +109,10 @@ super_power_total desc limit 5;
 ![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive8.png?raw=true)
 
 4. select count(hero_name) CountHero,hero_gender from heroes  group by(hero_gender);
-https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive9.png?raw=true
+![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive9.png?raw=true)
 
 5. select MAX(hero_height) MAXHEIGHT,hero_gender from heroes  group by(hero_gender);
-https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive10.png?raw=true
+![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive10.png?raw=true)
 
 7.   select MAX(hero_weight) MAXWEIGHT,hero_gender from heroes  group by(hero_gender);
 
