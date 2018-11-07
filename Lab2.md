@@ -44,6 +44,7 @@ We used the super hero dataset for Hive use case.
 ![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive3.png?raw=true)
 
 4.   Load heroes Power table.
+https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive4.png?raw=true
 
 5.   Create the super_ heroes_total power table from hero’s power table.
 
@@ -91,11 +92,6 @@ VisionInfrared +GrimReaping +MatterAbsorption +TheForce +Resurrection
 +OdinForce +
 SymbioteCostume +SpeedForce +PhoenixForce +MolecularDissipation +VisionCryo
 +Omnipresent +Omniscient) from heroes_super_powers;
-
-
-
-
-
 
 6.   Select statement from heroes and heroes super powers total table.
 
