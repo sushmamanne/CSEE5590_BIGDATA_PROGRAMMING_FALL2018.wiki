@@ -38,7 +38,7 @@ We used the super hero dataset for Hive use case.
 
 2.   Load the heroes table using the load statement
 
-
+![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/Lab2/documentation/Hive2.png?raw=true)
 
 3.   Created the Heroes Super powers Table.
 
