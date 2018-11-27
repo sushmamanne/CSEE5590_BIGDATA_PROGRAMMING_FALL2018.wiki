@@ -36,5 +36,5 @@ Graph Frames are saved as shown below.
 
 BFS
 
-![](![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/M2ICP6/documentation/icp6.6.PNG?raw=true))
+![](https://github.com/sushmamanne/CSEE5590_BIGDATA_PROGRAMMING_FALL2018/blob/master/M2ICP6/documentation/icp6.6.PNG?raw=true)
 
